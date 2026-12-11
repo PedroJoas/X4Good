@@ -15,3 +15,8 @@
        python -m app.carga   # alimenta o banco e cria as comunidades
        python -m app.menu    # aplicação
 
+Os relacionamentos são representados pelo diagrama abaixo:
+
+![Diagrama de relacionamentos](diagrama_relacionamentos.jpg)
+
+Os nomes das relações estão em inglês no código, igual no documento das requisições.
